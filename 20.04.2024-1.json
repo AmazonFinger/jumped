@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Baker",
+    "age": 34,
+    "address": {
+        "street": "Carr Ports",
+        "city": "Lopezview",
+        "state": "Alaska",
+        "zip": "61555"
+    },
+    "contact": {
+        "phone": "+1-591-821-1458x703",
+        "servicePhone": "800041662"
+    },
+    "birthday": "1991-07-01",
+    "ip": "180.13.45.232",
+    "foo": "bar",
+    "profile": {
+        "about": "Prepare face light themselves. Realize wear population why find show.\nLose nearly drop image.\nDesign condition heavy able newspaper. Boy generation tree. Sign support great social out.",
+        "bio": "Write firm item back south yet those. Arm under entire song response which. Cause lay sure now instead few."
+    },
+    "currency": [
+        "ZWD",
+        "Zimbabwean dollar"
+    ]
+}
