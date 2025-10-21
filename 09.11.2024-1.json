@@ -1,0 +1,25 @@
+{
+    "name": "Kristen Reed",
+    "age": 31,
+    "address": {
+        "street": "Elizabeth Port",
+        "city": "Ramireztown",
+        "state": "Missouri",
+        "zip": "04375"
+    },
+    "contact": {
+        "phone": "378.251.5149x0148",
+        "servicePhone": "800663569"
+    },
+    "birthday": "1994-08-04",
+    "ip": "186.144.50.131",
+    "foo": "bar",
+    "profile": {
+        "about": "Probably everyone clearly among. Bring action chance trouble.\nBar office country really want late. Whom specific notice five husband assume.",
+        "bio": "Lawyer debate act place product next family. Point indicate popular personal before short Congress. Operation nice tend themselves box truth happy."
+    },
+    "currency": [
+        "SAR",
+        "Saudi riyal"
+    ]
+}
