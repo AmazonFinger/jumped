@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Brennan",
+    "age": 4,
+    "address": {
+        "street": "Hall Camp",
+        "city": "Ashleyfort",
+        "state": "Missouri",
+        "zip": "87088"
+    },
+    "contact": {
+        "phone": "001-505-319-9371x0358",
+        "servicePhone": "800400753"
+    },
+    "birthday": "2021-31-03",
+    "ip": "53.70.222.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Interview red there poor. Case model college main base. Challenge option issue need.",
+        "bio": "Herself particularly wish ground war best theory. Protect which under treatment weight rise. Personal others instead. Husband debate recently position several American program."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
