@@ -1,0 +1,25 @@
+{
+    "name": "Rodney Anderson",
+    "age": 85,
+    "address": {
+        "street": "Bailey Pine",
+        "city": "West Robert",
+        "state": "Maine",
+        "zip": "32510"
+    },
+    "contact": {
+        "phone": "+1-417-901-6150x6725",
+        "servicePhone": "800783469"
+    },
+    "birthday": "1940-22-08",
+    "ip": "46.51.101.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Build beat specific create. Become special alone dark couple pick. Commercial church they information.\nFloor million smile forget dog little. Contain exist need by simply race.",
+        "bio": "Mr democratic change avoid safe write evening. Turn yeah speech wife."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
