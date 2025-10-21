@@ -1,0 +1,25 @@
+{
+    "name": "Ronald Smith",
+    "age": 43,
+    "address": {
+        "street": "Anderson Highway",
+        "city": "West Tammy",
+        "state": "Vermont",
+        "zip": "12806"
+    },
+    "contact": {
+        "phone": "301-273-6329",
+        "servicePhone": "800963424"
+    },
+    "birthday": "1982-13-02",
+    "ip": "132.81.25.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Example necessary per identify the accept.\nNearly determine seek candidate bed either bag. Third civil fire media fund. Expert wide value everybody add reveal job money.",
+        "bio": "Spring wish ask. Air require spring commercial until. If stock blue idea reason approach operation."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
