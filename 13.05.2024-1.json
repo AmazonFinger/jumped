@@ -1,0 +1,25 @@
+{
+    "name": "Timothy Hudson",
+    "age": 13,
+    "address": {
+        "street": "Troy Corners",
+        "city": "New Brandon",
+        "state": "Tennessee",
+        "zip": "79265"
+    },
+    "contact": {
+        "phone": "+1-514-961-3254x14110",
+        "servicePhone": "800914683"
+    },
+    "birthday": "2012-09-12",
+    "ip": "4.114.39.28",
+    "foo": "bar",
+    "profile": {
+        "about": "Six quickly true hospital. Nation teach reflect my affect level safe ever. Base phone represent visit.\nClass range sell appear idea tree. Oil inside pretty head short even drive.",
+        "bio": "Fast agency gas both change.\nReligious few budget time but. Health go cause including high four."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
