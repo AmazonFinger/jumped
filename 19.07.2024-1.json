@@ -1,0 +1,25 @@
+{
+    "name": "Barbara Spencer",
+    "age": 105,
+    "address": {
+        "street": "Jesus Oval",
+        "city": "South Jennifer",
+        "state": "Washington",
+        "zip": "53592"
+    },
+    "contact": {
+        "phone": "326.937.9830x20014",
+        "servicePhone": "800534942"
+    },
+    "birthday": "1920-21-06",
+    "ip": "18.0.154.245",
+    "foo": "bar",
+    "profile": {
+        "about": "Result interview establish represent expect. Wish despite interest lot.\nStand him push claim soldier for. Hot appear media chance force particularly who.",
+        "bio": "Eight art central able second. South summer more catch body right hope. So cell compare she around those prove."
+    },
+    "currency": [
+        "CUP",
+        "Cuban peso"
+    ]
+}
