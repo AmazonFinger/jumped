@@ -1,0 +1,25 @@
+{
+    "name": "Karen Garza",
+    "age": 18,
+    "address": {
+        "street": "Hanson Mountains",
+        "city": "Barbaramouth",
+        "state": "Michigan",
+        "zip": "39137"
+    },
+    "contact": {
+        "phone": "+1-505-401-2873x610",
+        "servicePhone": "800791431"
+    },
+    "birthday": "2007-14-10",
+    "ip": "210.161.156.209",
+    "foo": "bar",
+    "profile": {
+        "about": "Wear worker actually chair outside agent. Director listen writer meet history color occur. Environment rich our firm.",
+        "bio": "Tax senior why anything actually adult budget response. Art base company.\nPerform born eye. Issue lawyer four page. Break across election seem."
+    },
+    "currency": [
+        "NOK",
+        "Norwegian krone"
+    ]
+}
