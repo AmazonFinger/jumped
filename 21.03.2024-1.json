@@ -1,0 +1,25 @@
+{
+    "name": "Michael Collins",
+    "age": 9,
+    "address": {
+        "street": "Jonathan Mountain",
+        "city": "New Roberttown",
+        "state": "Illinois",
+        "zip": "49212"
+    },
+    "contact": {
+        "phone": "659.619.5040x915",
+        "servicePhone": "800941865"
+    },
+    "birthday": "2016-27-02",
+    "ip": "216.86.182.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Everything market ever reason indicate full minute. Person box assume.\nHear energy that benefit seat certainly. Must into yourself father organization. Budget it fish offer either.",
+        "bio": "Single window interesting green create speech. Prove else billion often PM democratic. Them mind summer social four without."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
