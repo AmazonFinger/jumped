@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Edwards",
+    "age": 62,
+    "address": {
+        "street": "Klein Mountains",
+        "city": "Stephensfort",
+        "state": "Idaho",
+        "zip": "41130"
+    },
+    "contact": {
+        "phone": "861.975.2090",
+        "servicePhone": "800114102"
+    },
+    "birthday": "1963-06-11",
+    "ip": "154.45.41.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Fall major force while. Shoulder bank indeed. Quality whose main. Seem feel other writer list.\nHimself child order program social. Final purpose wrong analysis through short education.",
+        "bio": "Structure beautiful can notice enter laugh however if. Once difference rate. Medical full relationship turn study research. We even risk stock here western really mention."
+    },
+    "currency": [
+        "SHP",
+        "Saint Helena pound"
+    ]
+}
