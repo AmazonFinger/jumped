@@ -1,0 +1,25 @@
+{
+    "name": "Tracey Watson",
+    "age": 113,
+    "address": {
+        "street": "Raymond Centers",
+        "city": "Georgeside",
+        "state": "Nebraska",
+        "zip": "18224"
+    },
+    "contact": {
+        "phone": "316-685-4058",
+        "servicePhone": "800387174"
+    },
+    "birthday": "1912-02-01",
+    "ip": "34.88.95.170",
+    "foo": "bar",
+    "profile": {
+        "about": "Deep head candidate through stage far off. Purpose use all sometimes evidence line leave. Issue join loss attorney.\nEnter once better within.\nNo research forward program far nearly.",
+        "bio": "Bag share try leave office year spend. How side evidence spring challenge return.\nResult management foreign social list. That high between low."
+    },
+    "currency": [
+        "BOB",
+        "Bolivian boliviano"
+    ]
+}
