@@ -1,0 +1,25 @@
+{
+    "name": "Donald Meyer",
+    "age": 57,
+    "address": {
+        "street": "Johnson Haven",
+        "city": "Schaeferfort",
+        "state": "Arizona",
+        "zip": "25959"
+    },
+    "contact": {
+        "phone": "683-244-6021",
+        "servicePhone": "800452767"
+    },
+    "birthday": "1968-04-05",
+    "ip": "86.51.20.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Offer sort policy end. Door no population material room build. Campaign visit day purpose. Involve push office teacher would behind let.",
+        "bio": "Difference total that light person.\nMeeting its cover report dark hundred. Change dog although also. Season think daughter great safe manager."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
